@@ -27,7 +27,8 @@ My mathematics is the **ONE / WS3A / Kazamibeau** prime-number framework. It sta
 
 **Selected Zenodo preprints**
 
-* The Riemann Hypothesis in ONE: Exact Receipt-Genealogy Proof, Completed-Divisor Reduction, and Dependency Ledger · [10.5281/zenodo.23189166](https://doi.org/10.5281/zenodo.23189166)
+* The Riemann Hypothesis in ONE: Prime Numbers, Reciprocal Balance and Infinite Continuation (reader edition, 7 Dec 2026) · [10.5281/zenodo.24956848](https://doi.org/10.5281/zenodo.24956848)
+* The Riemann Hypothesis in ONE: Exact Receipt-Genealogy Proof, Completed-Divisor Reduction, and Dependency Ledger (6 Oct 2026) · [10.5281/zenodo.23189166](https://doi.org/10.5281/zenodo.23189166)
 * The Yang–Mills Existence and Mass Gap in ONE · [10.5281/zenodo.23931629](https://doi.org/10.5281/zenodo.23931629)
 * The Hodge Conjecture in ONE · [10.5281/zenodo.23194106](https://doi.org/10.5281/zenodo.23194106)
 * The Kazamibeau Field: Prime Phase DNA · [10.5281/zenodo.22088542](https://doi.org/10.5281/zenodo.22088542)
